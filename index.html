@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naumov Matvey — Портфолио</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav" aria-label="Главная навигация">
+      <a href="#" class="logo">Naumov Matvey</a>
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__list" id="navList">
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#projects">Проекты</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <h1>Привет, я <span class="accent">Матвей</span> и я Frontend-разработчик</h1>
+      <p>Я умею делать адаптивные и доступные интерфейсы.</p>
+      <button class="btn" id="themeToggle">🌙 Сменить тему</button>
+    </section>
+
+    <section class="projects" id="projects">
+      <h2>Мои проекты</h2>
+      <div class="projects__grid" id="projectsGrid"></div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Связаться со мной</h2>
+      <form class="form" id="contactForm" novalidate>
+        <label>
+          Имя
+          <input type="text" name="name" required minlength="2">
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          Сообщение
+          <textarea name="message" rows="4" required minlength="10"></textarea>
+        </label>
+        <button type="submit" class="btn">Отправить</button>
+        <p class="form__msg" id="formMsg" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Naumov Matvey. Все права защищены.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
